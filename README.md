@@ -1,113 +1,163 @@
-# Hi, I'm Garv Mittal 👋
+# Hi, I'm Garv Mittal
 
-🎓 **B.Tech Electronics & Communication Engineering Student** at Bharati Vidyapeeth's College of Engineering (GGSIPU)
+🎓 **B.Tech ECE @ GGSIPU | Minor in Computer Science**
 
-🔐 **Cybersecurity Enthusiast | Linux Homelab Builder | Undergraduate Researcher & Team Lead (BCI Research) | President of TechShuttle BVCOE**
+🔐 **Cybersecurity Enthusiast | Linux & Security Operations | Homelab Builder | Undergraduate Researcher | Technical Lead**
 
-I'm passionate about cybersecurity, Linux systems administration, self-hosted infrastructure, and automation. My work spans security monitoring, network defense, hands-on home-lab infrastructure, research in Brain-Computer Interfaces (BCI), and building practical tools that solve real-world problems.
+I'm focused on building practical cybersecurity skills through hands-on labs, Linux administration, security monitoring, incident triage, and network security.
 
----
-
-## 🚀 Current Focus
-
-- Cybersecurity fundamentals — network security, SIEM, incident response
-- Linux hardening & self-hosted infrastructure (homelab)
-- Security monitoring with the Elastic Stack (ELK)
-- Open Source Contributions (GSSoC 2026)
-- AI Agents & Automation
-- Brain-Computer Interface Research
+I learn by building — from hardening Linux servers and deploying security infrastructure to investigating simulated incidents and experimenting with SOC workflows.
 
 ---
 
-## 🏆 Highlights
+## 🔐 Current Focus
 
-- Completed 4 industry-designed cybersecurity job simulations (AIG, Mastercard, Deloitte Australia, EY Technology Risk) via Forage
-- Practiced SOC workflows and SIEM fundamentals using the Elastic Stack (Hack The Box, via LinkedIn Learning)
-- Built and hardened a self-hosted Linux homelab — headless administration, firewalling, and network security
-- President of TechShuttle, leading a 100+ member technical community
-- Team Lead for BCI Research under Dean R&D, BVCOE
-- Contributor at GirlScript Summer of Code (GSSoC) 2026
-
----
-
-## 🔐 Cybersecurity Experience
-
-**Virtual Job Simulations — Forage** *(Jul 2026)*
-- Completed four industry-designed simulations covering incident response, phishing analysis, and enterprise risk assessment:
-  - **AIG (Shields Up)** — responded to a simulated zero-day vulnerability and executed a ransomware-bypass exercise under time pressure
-  - **Mastercard** — designed and evaluated phishing email simulations, recommended security-awareness improvements
-  - **Deloitte Australia & EY Technology Risk** — assessed IT controls and technology risk, proposed mitigation strategies aligned to enterprise frameworks
-
-**Security Monitoring & SIEM Fundamentals — Hack The Box (via LinkedIn Learning)** *(Aug 2026)*
-- Practiced core SOC workflows using the Elastic Stack (ELK) — log ingestion, dashboarding, and alert triage — for hands-on SIEM-based security monitoring
-
-**Certifications**
-- Security Monitoring and SIEM Fundamentals — Cybersecurity Labs Powered by Hack The Box (LinkedIn Learning), Aug 2026
-- Foundations of Cybersecurity — Google (Coursera), Jun 2026
+- Security Operations & SOC fundamentals
+- SIEM, security monitoring & log analysis
+- Linux administration & hardening
+- Network security & troubleshooting
+- Incident triage & response
+- Phishing analysis & IOC fundamentals
+- Docker / Podman & containerized infrastructure
+- Building a practical cybersecurity homelab
 
 ---
 
-## 💻 Tech Stack
+## 🛡️ Cybersecurity Journey
 
-### Cybersecurity
-Network Security • Linux Security • SIEM (Elastic Stack) • Incident Response • Threat & Vulnerability Management • Phishing Analysis • IT Controls & Risk Assessment • Firewalls (UFW)
+My current learning path focuses on developing the foundations required for a SOC / security operations role:
 
-### Languages
-Python • JavaScript • C
+**Linux → Networking → Security Fundamentals → SIEM → Log Analysis → Incident Triage → Detection & Response**
 
-### Frontend
-React.js • HTML5 • CSS3 • Tailwind CSS
+I'm actively building hands-on projects instead of relying only on certifications and theoretical coursework.
 
-### Libraries & Frameworks
-NumPy • Pandas • Tkinter • React Router
+### Hands-on Experience
 
-### Tools & Platforms
-Linux • Bash • Docker • Git • GitHub • Neovim • VS Code
-
-### Core Concepts
-Data Structures & Algorithms • OOP • Debugging • Version Control
+- Completed cybersecurity simulations covering phishing analysis, security awareness, technology risk, IT controls, and security governance
+- Practiced SIEM and security monitoring workflows using the Elastic Stack
+- Built a containerized SOC help-desk environment for practicing ticket-based incident handling
+- Hardened a headless Debian server using SSH, UFW, systemd, and least-exposure principles
+- Working toward expanding the homelab into an attacker / target / monitoring environment
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Cybersecurity Projects
 
-### Linux Homelab Server
-**Debian 13 • Docker • SSH • UFW • Linux Hardening**
-- Converted an old laptop into a headless, remotely managed Linux server
-- Configured SSH, NetworkManager, Avahi, and a default-deny UFW firewall
-- Reduced attack surface by auditing exposed ports and removing unnecessary API exposure
-- Deployed self-hosted services including Uptime Kuma, CasaOS, and n8n via Docker Compose
-- Implemented persistent storage using UUID-based mounting
-- Actively evolving into a cybersecurity lab (attacker/target/monitoring architecture) for hands-on practice with network reconnaissance, packet analysis, and log analysis
+### SOCDesk — Security Operations Help Desk Lab
 
-### Amazon E-Commerce Clone
-**HTML • CSS • JavaScript**
-- Recreated Amazon's storefront UI with responsive design
-- Deployed on Vercel
+**osTicket • MySQL • Podman • Linux**
 
-### Flash Card Learning App
-**Python • Tkinter**
-- Built a spaced-repetition flashcard application
-- Automated card flipping and progress tracking
-- Persisted learning progress across sessions using JSON
+A containerized SOC help-desk environment designed to simulate real-world security operations workflows.
+
+- Simulated security ticket intake, triage, investigation, escalation, remediation, and closure
+- Investigated scenarios involving phishing, suspicious logins, malware alerts, account lockouts, and VPN issues
+- Practiced structured incident documentation and ticket lifecycle management
+- Built the environment using containers for reproducible deployment
+
+---
+
+### Linux Security Homelab
+
+**Debian 13 • Docker • Podman • SSH • UFW • systemd**
+
+A self-hosted Linux environment built on repurposed hardware for developing practical system administration and cybersecurity skills.
+
+- Hardened a headless Debian server using SSH and UFW firewall rules
+- Applied least-exposure principles to reduce unnecessary attack surface
+- Deployed containerized services using Docker / Podman
+- Configured persistent storage using UUID-based `fstab` entries
+- Practiced remote administration, service management, networking, and troubleshooting
+- Expanding the environment toward an attacker / target / monitoring cybersecurity lab
+
+[View Homelab →](https://github.com/Garvv-Mittal/Homelab)
+
+---
 
 ### Password Manager
+
 **Python**
-- Developed a secure CLI password vault with encrypted local storage
-- Added master-password authentication and credential management
-- Implemented validation and error handling to prevent data corruption or unauthorized access
+
+A command-line password vault focused on secure credential storage and authentication.
+
+- Encrypted local credential storage
+- Master-password authentication
+- Input validation and error handling
+- Secure credential management workflow
 
 ---
 
-## 🌱 Open Source
+## 🧰 Technical Skills
 
-### GSSoC 2026 Contributor
-- Selected contributor in the AI & Agents Track
-- Collaborating on real-world open-source projects
-- Contributing through pull requests, issue resolution, and community engagement
+### Cybersecurity
+`SIEM` `Security Monitoring` `Log Analysis` `Incident Triage` `Incident Response`  
+`Phishing Analysis` `IOC Fundamentals` `Network Security` `Access Control` `Technology Risk`
+
+### Security & Infrastructure
+`Linux` `SSH` `UFW` `Docker` `Docker Compose` `Podman` `systemd`  
+`osTicket` `MySQL` `Git` `GitHub`
+
+### Networking
+`TCP/IP` `Networking` `Network Troubleshooting` `Firewalls`
+
+### Programming & Scripting
+`Python` `Bash` `C` `JavaScript`
 
 ---
 
+## 🎓 Certifications & Training
+
+- **Foundations of Cybersecurity** — Google / Coursera
+- **SIEM / Security Operations Training** — Hack The Box
+- **Cybersecurity Virtual Experience Programs** — Forage
+  - Mastercard
+  - Deloitte Technology Risk
+  - EY Technology Risk
+  - AIG Shields Up
+
+---
+
+## 🔬 Research
+
+### Brain-Computer Interface Research
+
+**Undergraduate Researcher & Team Lead — BVCOE R&D**
+
+Leading a 5-member research team working on EEG signal acquisition, preprocessing, and classification for Brain-Computer Interface applications.
+
+While my primary career focus is cybersecurity, research has strengthened my experience in technical problem-solving, experimentation, documentation, and team coordination.
+
+---
+
+## 👨‍💻 Leadership
+
+### President — TechShuttle
+
+Lead a **100+ member technical society**, coordinating technical events, student teams, collaborations, and execution.
+
+- Lead technical teams and delegate responsibilities
+- Coordinate events from planning through execution
+- Manage cross-team communication and problem-solving
+- Organize technical initiatives and student engagement
+
+---
+
+## 📚 Currently Learning
+
+```text
+Linux Security
+      ↓
+Networking
+      ↓
+SIEM & Log Analysis
+      ↓
+SOC Operations
+      ↓
+Incident Response
+      ↓
+Detection Engineering
+      ↓
+Practical Security Labs
+```
 ## 📫 Connect With Me
 
 - LinkedIn: https://linkedin.com/in/garvvmittal
