@@ -1,8 +1,27 @@
-# Hi, I'm Garv Mittal
+<div align="center">
 
-🎓 **B.Tech ECE @ GGSIPU | Minor in Computer Science**
+<img width="100%" alt="Garv Mittal — Cybersecurity and Security Operations" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:064E3B,100:0891B2&height=200&section=header&text=Garv%20Mittal&fontSize=55&fontColor=FFFFFF&desc=Cybersecurity%20%7C%20Linux%20%7C%20Security%20Operations&descSize=16&descAlignY=75" />
 
-🔐 **Cybersecurity Enthusiast | Security Operations | Linux & Network Security | Homelab Builder | Undergraduate Researcher**
+<img alt="Cybersecurity | Network Analysis | Homelab" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=22C55E&center=true&vCenter=true&width=600&lines=Building+practical+cybersecurity+skills;Investigating+network+traffic;Building+and+hardening+Linux+systems;Learning+Security+Operations" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/garvvmittal)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/Garvv-Mittal)
+[![Email](https://img.shields.io/badge/Email-Contact-0891B2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:garv.mittal31@gmail.com)
+
+**B.Tech ECE @ GGSIPU · Minor in Computer Science · Third Year**
+
+</div>
+
+## `whoami`
+
+```yaml
+name: Garv Mittal
+focus: Cybersecurity / Security Operations
+environment: Fedora Workstation + Debian Homelab
+interests: [Network Analysis, SIEM, Linux Security, Incident Triage]
+roles: [TechShuttle President, Undergraduate Researcher]
+approach: Learn by building, investigating and documenting
+```
 
 I'm a third-year engineering student focused on building practical cybersecurity skills through hands-on labs, Linux administration, packet analysis, security monitoring, and incident triage.
 
@@ -23,6 +42,51 @@ I learn by building — from hardening Linux servers and deploying security infr
 ---
 
 ## 🚀 Featured Cybersecurity Projects
+
+<table>
+<tr><td width="50%" valign="top">
+
+**01 / Network Traffic Analysis**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Status](https://img.shields.io/badge/Status-In_progress-0891B2?style=flat-square)
+
+Live packet capture, TCP/IP and TLS investigations.
+
+[Explore repository →](https://github.com/Garvv-Mittal/network-traffic-analysis)
+
+</td><td width="50%" valign="top">
+
+**02 / SOCDesk**
+
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
+
+Simulated incident triage and security ticket workflows.
+
+</td></tr>
+<tr><td valign="top">
+
+**03 / Linux Security Homelab**
+
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
+
+Self-hosted infrastructure, hardening and remote administration.
+
+[Explore repository →](https://github.com/Garvv-Mittal/Homelab)
+
+</td><td valign="top">
+
+**04 / Password Manager**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+Local credential storage and authentication.
+
+</td></tr>
+</table>
+
+<details>
+<summary><b>View detailed project experience</b></summary>
+
 
 ### Network Traffic Analysis
 
@@ -77,7 +141,21 @@ A command-line password vault focused on credential storage and authentication.
 
 ---
 
-## 🧰 Technical Skills
+</details>
+
+## 🧰 Technical Arsenal
+
+<div align="center">
+
+<img alt="Linux, Debian, Docker, Git, GitHub, Python, Bash, C, JavaScript, MySQL" src="https://skillicons.dev/icons?i=linux,debian,docker,git,github,py,bash,c,js,mysql&perline=10" />
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Elastic](https://img.shields.io/badge/Elastic-005571?style=for-the-badge&logo=elastic&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
+
+</div>
+
 
 | Domain | Skills & Tools |
 | --- | --- |
@@ -142,17 +220,27 @@ Incident Response & Detection Engineering
 
 ---
 
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Garvv-Mittal&show_icons=true&theme=github_dark&hide_border=true" />
+<img width="48%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Garvv-Mittal&layout=compact&theme=github_dark&hide_border=true" />
+
+</div>
+
 ## 📫 Connect With Me
 
 - [LinkedIn](https://linkedin.com/in/garvvmittal)
 - [GitHub](https://github.com/Garvv-Mittal)
 - [Email](mailto:garv.mittal31@gmail.com)
 
-###
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Garvv-Mittal/Garvv-Mittal/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Garvv-Mittal/Garvv-Mittal/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Garvv-Mittal/Garvv-Mittal/output/pacman-contribution-graph.svg">
+  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/Garvv-Mittal/Garvv-Mittal/output/pacman-contribution-graph.svg">
 </picture>
 
-###
+<div align="center">
+<img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:064E3B,100:0891B2&height=100&section=footer" />
+</div>
