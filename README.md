@@ -2,46 +2,42 @@
 
 🎓 **B.Tech ECE @ GGSIPU | Minor in Computer Science**
 
-🔐 **Cybersecurity Enthusiast | Linux & Security Operations | Homelab Builder | Undergraduate Researcher | Technical Lead**
+🔐 **Cybersecurity Enthusiast | Security Operations | Linux & Network Security | Homelab Builder | Undergraduate Researcher**
 
-I'm focused on building practical cybersecurity skills through hands-on labs, Linux administration, security monitoring, incident triage, and network security.
+I'm a third-year engineering student focused on building practical cybersecurity skills through hands-on labs, Linux administration, packet analysis, security monitoring, and incident triage.
 
-I learn by building — from hardening Linux servers and deploying security infrastructure to investigating simulated incidents and experimenting with SOC workflows.
+I learn by building — from hardening Linux servers and deploying security infrastructure to analyzing real network traffic and simulating SOC workflows.
 
 ---
 
 ## 🔐 Current Focus
 
-- Security Operations & SOC fundamentals
-- SIEM, security monitoring & log analysis
-- Linux administration & hardening
-- Network security & troubleshooting
-- Incident triage & response
-- Phishing analysis & IOC fundamentals
-- Docker / Podman & containerized infrastructure
-- Building a practical cybersecurity homelab
-
----
-
-## 🛡️ Cybersecurity Journey
-
-My current learning path focuses on developing the foundations required for a SOC / security operations role:
-
-**Linux → Networking → Security Fundamentals → SIEM → Log Analysis → Incident Triage → Detection & Response**
-
-I'm actively building hands-on projects instead of relying only on certifications and theoretical coursework.
-
-### Hands-on Experience
-
-- Completed cybersecurity simulations covering phishing analysis, security awareness, technology risk, IT controls, and security governance
-- Practiced SIEM and security monitoring workflows using the Elastic Stack
-- Built a containerized SOC help-desk environment for practicing ticket-based incident handling
-- Hardened a headless Debian server using SSH, UFW, systemd, and least-exposure principles
-- Working toward expanding the homelab into an attacker / target / monitoring environment
+- Security Operations (SOC) and incident triage
+- SIEM, security monitoring and log analysis
+- Network traffic analysis using Wireshark and TShark
+- Linux administration and system hardening
+- Phishing analysis and IOC fundamentals
+- Containerized security infrastructure
+- Practical cybersecurity homelab development
 
 ---
 
 ## 🚀 Featured Cybersecurity Projects
+
+### Network Traffic Analysis
+
+**Wireshark • TShark • TCP/IP • Fedora Linux**
+
+A hands-on network investigation portfolio focused on packet capture, protocol analysis and network security monitoring.
+
+- Captured and analyzed live network traffic using Wireshark and TShark
+- Investigated protocol hierarchy, IP endpoints and MAC addresses
+- Examined TCP sequence numbers, acknowledgments and flags
+- Identified TLS server names and explored metadata visible in encrypted traffic
+- Documented reproducible analysis commands, observations and investigation limitations
+- Expanding into TCP session reconstruction, reconnaissance detection and suspicious traffic analysis
+
+[View Network Traffic Analysis →](https://github.com/Garvv-Mittal/network-traffic-analysis)
 
 ### SOCDesk — Security Operations Help Desk Lab
 
@@ -49,58 +45,47 @@ I'm actively building hands-on projects instead of relying only on certification
 
 A containerized SOC help-desk environment designed to simulate real-world security operations workflows.
 
-- Simulated security ticket intake, triage, investigation, escalation, remediation, and closure
-- Investigated scenarios involving phishing, suspicious logins, malware alerts, account lockouts, and VPN issues
+- Simulated security ticket intake, triage, investigation, escalation, remediation and closure
+- Investigated simulated phishing, suspicious logins, malware alerts, account lockouts and VPN issues
 - Practiced structured incident documentation and ticket lifecycle management
-- Built the environment using containers for reproducible deployment
-
----
+- Built a containerized environment for reproducible deployment
 
 ### Linux Security Homelab
 
 **Debian 13 • Docker • Podman • SSH • UFW • systemd**
 
-A self-hosted Linux environment built on repurposed hardware for developing practical system administration and cybersecurity skills.
+A self-hosted Linux environment built on repurposed hardware for practical system administration and cybersecurity training.
 
 - Hardened a headless Debian server using SSH and UFW firewall rules
 - Applied least-exposure principles to reduce unnecessary attack surface
-- Deployed containerized services using Docker / Podman
+- Deployed containerized services using Docker and Podman
 - Configured persistent storage using UUID-based `fstab` entries
-- Practiced remote administration, service management, networking, and troubleshooting
-- Expanding the environment toward an attacker / target / monitoring cybersecurity lab
+- Practiced remote administration, service management, networking and troubleshooting
+- Expanding toward an attacker / target / monitoring lab
 
 [View Homelab →](https://github.com/Garvv-Mittal/Homelab)
-
----
 
 ### Password Manager
 
 **Python**
 
-A command-line password vault focused on secure credential storage and authentication.
+A command-line password vault focused on credential storage and authentication.
 
 - Encrypted local credential storage
 - Master-password authentication
 - Input validation and error handling
-- Secure credential management workflow
 
 ---
 
 ## 🧰 Technical Skills
 
-### Cybersecurity
-`SIEM` `Security Monitoring` `Log Analysis` `Incident Triage` `Incident Response`  
-`Phishing Analysis` `IOC Fundamentals` `Network Security` `Access Control` `Technology Risk`
-
-### Security & Infrastructure
-`Linux` `SSH` `UFW` `Docker` `Docker Compose` `Podman` `systemd`  
-`osTicket` `MySQL` `Git` `GitHub`
-
-### Networking
-`TCP/IP` `Networking` `Network Troubleshooting` `Firewalls`
-
-### Programming & Scripting
-`Python` `Bash` `C` `JavaScript`
+| Domain | Skills & Tools |
+| --- | --- |
+| Security Operations | SIEM, Elastic Stack, security monitoring, log analysis, incident triage, phishing analysis, IOC fundamentals |
+| Network Security | Wireshark, TShark, dumpcap, packet capture, TCP/IP, DNS, TLS, protocol analysis, firewalls |
+| Systems & Infrastructure | Linux (Fedora, Debian), SSH, UFW, systemd, Docker, Docker Compose, Podman |
+| Tools & Databases | osTicket, MySQL, Git, GitHub |
+| Programming & Scripting | Python, Bash, C, JavaScript |
 
 ---
 
@@ -122,9 +107,9 @@ A command-line password vault focused on secure credential storage and authentic
 
 **Undergraduate Researcher & Team Lead — BVCOE R&D**
 
-Leading a 5-member research team working on EEG signal acquisition, preprocessing, and classification for Brain-Computer Interface applications.
+Leading a 5-member research team working on EEG signal acquisition, preprocessing and classification for Brain-Computer Interface applications.
 
-While my primary career focus is cybersecurity, research has strengthened my experience in technical problem-solving, experimentation, documentation, and team coordination.
+Research has strengthened my technical problem-solving, experimentation, documentation and team coordination skills.
 
 ---
 
@@ -132,7 +117,7 @@ While my primary career focus is cybersecurity, research has strengthened my exp
 
 ### President — TechShuttle
 
-Lead a **100+ member technical society**, coordinating technical events, student teams, collaborations, and execution.
+Lead a **100+ member technical society**, coordinating technical events, student teams, collaborations and execution.
 
 - Lead technical teams and delegate responsibilities
 - Coordinate events from planning through execution
@@ -141,28 +126,27 @@ Lead a **100+ member technical society**, coordinating technical events, student
 
 ---
 
-## 📚 Currently Learning
+## 📚 Cybersecurity Learning Roadmap
 
 ```text
-Linux Security
-      ↓
-Networking
-      ↓
+Linux & System Hardening
+          ↓
+Networking & Packet Analysis
+          ↓
 SIEM & Log Analysis
-      ↓
-SOC Operations
-      ↓
-Incident Response
-      ↓
-Detection Engineering
-      ↓
-Practical Security Labs
+          ↓
+SOC Operations & Incident Triage
+          ↓
+Incident Response & Detection Engineering
 ```
+
+---
+
 ## 📫 Connect With Me
 
-- LinkedIn: https://linkedin.com/in/garvvmittal
-- GitHub: https://github.com/Garvv-Mittal
-- Email: garv.mittal31@gmail.com
+- [LinkedIn](https://linkedin.com/in/garvvmittal)
+- [GitHub](https://github.com/Garvv-Mittal)
+- [Email](mailto:garv.mittal31@gmail.com)
 
 ###
 <picture>
